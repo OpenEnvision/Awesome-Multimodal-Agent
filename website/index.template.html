@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<!-- Generated as /index.html from website/index.template.html. Edit the template and run npm run build; catalog content comes from README.md. -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Awesome Multimodal Agents — OpenEnvision</title>
+  <meta name="description" content="Explore the OpenEnvision Library of multimodal agents: systems, models, methods, benchmarks, engineering resources, and reusable skills.">
+  <link rel="canonical" href="https://openenvision.github.io/Awesome-Multimodal-Agent/">
+  <meta property="og:title" content="Awesome Multimodal Agents — OpenEnvision">
+  <meta property="og:description" content="Multimodal agents. One research library. Explore agent systems, papers, and open resources.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://openenvision.github.io/Awesome-Multimodal-Agent/">
+  <meta property="og:image" content="https://openenvision.github.io/Awesome-Multimodal-Agent/assets/site/openenvision-mark.png">
+  <link rel="icon" href="./assets/site/openenvision-mark.png">
+  <link rel="stylesheet" href="./assets/site/styles.css">
+  <link rel="stylesheet" href="./assets/site/agent.css">
+  <script type="module" src="./assets/site/app.js"></script>
+</head>
+<body>
+  <a href="#library" class="skip-link">Skip to research library</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://openenvision.github.io/" aria-label="OpenEnvision research hub"><img src="./assets/site/openenvision-mark.png" alt="" width="42" height="42"><span>OpenEnvision</span></a>
+      <span class="brand-divider"></span><a href="#top" class="library-wordmark">Library</a>
+      <nav aria-label="Main navigation"><a href="#library" class="nav-library">Library</a><a href="#taxonomy">Taxonomy</a><a href="#about">About</a><a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent/" class="button github-button" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><h1 id="hero-title">Multimodal agents.<br>One research library.</h1><div class="red-rule"></div><p>Explore the systems, papers, and open resources<br class="desktop-break"> connecting perception, action, and feedback.</p><div class="hero-actions"><a class="button primary" href="#library">Explore the library <span aria-hidden="true">↘</span></a><a class="text-link" href="#taxonomy">How the library is organized <span aria-hidden="true">→</span></a></div>
+        <div class="project-resources" aria-label="Project resources">
+          <a class="project-resource paper-resource" href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent#11-what-counts-as-a-multimodal-agent" target="_blank" rel="noopener noreferrer">
+            <svg class="project-resource-icon paper-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+            <div><div class="resource-topline"><strong>What counts as an agent?</strong><span class="resource-arrow" aria-hidden="true">↗</span></div><p>Read the inclusion criteria.</p></div>
+          </a>
+          <a class="project-resource repository-resource" href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent/" target="_blank" rel="noopener noreferrer">
+            <img class="project-resource-icon" src="./assets/site/github.svg" alt="" width="24" height="24">
+            <div><div class="resource-topline"><strong>GitHub</strong><span class="resource-arrow" aria-hidden="true">↗</span></div><p>Explore the list and contribute.</p></div>
+          </a>
+        </div>
+      </div>
+      {{AGENT_LOOP}}
+    </section>
+    <div class="stats-band"><div class="wrap stats"><span class="stats-intro">A living research collection</span><div><strong>{{COUNT}}</strong><span>Entries</span></div><div><strong>8</strong><span>Collections</span></div><div><strong>{{SPAN}}</strong><span>Research span</span></div></div></div>
+    <section class="library wrap" id="library" aria-labelledby="library-title">
+      <div class="section-heading"><h2 id="library-title">Explore the library <span class="red-dot" aria-hidden="true"></span></h2><span class="mono section-byline">Curated by OpenEnvision</span></div>
+      <noscript><p class="notice">Enable JavaScript to search and filter, or <a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent/">read the complete list on GitHub</a>.</p></noscript>
+      <p id="load-error" class="notice" hidden>Interactive browsing could not load. <a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent/">Browse the complete list on GitHub</a>, or reload to try again.</p>
+      <form class="search-tools" id="search-form" role="search">
+        <div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label for="search" class="sr-only">Search agents, papers, tools</label><input id="search" name="q" type="search" placeholder="Search agents, papers, tools…" autocomplete="off" maxlength="300" disabled><kbd aria-hidden="true">/</kbd></div>
+        <label class="select-box"><span class="sr-only">Filter by year</span><select id="year" disabled><option value="">All years</option>{{YEARS}}</select></label>
+        <label class="select-box sort-select"><span class="sr-only">Sort entries</span><select id="sort" disabled><option value="readme">README order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="az">Name A–Z</option></select></label>
+      </form>
+      <div class="library-layout">
+        <button class="mobile-categories button" id="mobile-categories" aria-expanded="false" aria-controls="category-sidebar">Collections & filters <span aria-hidden="true">＋</span></button>
+        <aside class="category-sidebar" id="category-sidebar" aria-label="Filter library by collection"><div id="category-tree">{{SIDEBAR}}</div><div class="sidebar-note"><span class="red-square"></span><p>Evidence-grounded.<br>Community-maintained.</p><a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent#contributing-and-curation" target="_blank" rel="noopener noreferrer">Suggest an entry ↗</a></div></aside>
+        <div class="results-panel">
+          <div class="results-top"><div><h3 id="results-title" tabindex="-1">All entries</h3><p id="results-description">Browse the complete collection.</p></div><button class="icon-button share-view" id="share-view" aria-label="Copy link to this view" title="Copy link to this view" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4M8 16l-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 1 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0" transform="translate(1 -1)"/></svg></button></div>
+          <div class="result-controls"><p id="result-count" role="status" aria-live="polite">{{COUNT}} entries</p><label><span>Resources</span><select id="resource" disabled><option value="">All links</option><option value="paper">With paper links</option><option value="code">With code links</option><option value="hf">With Hugging Face links</option></select></label></div>
+          <div class="active-filters" id="active-filters" hidden></div>
+          <div class="list-header" aria-hidden="true"><span>Year / category</span><span>Research entry</span><span>Resources</span><span></span></div>
+          <div id="entries">{{ENTRIES}}</div>
+          <div id="pagination" class="pagination"></div>
+          <p class="catalog-note">Research has one canonical placement. Engineering resources and skill packages are counted separately. Resource links do not imply released weights or a particular license.</p>
+        </div>
+      </div>
+    </section>
+    <section class="taxonomy wrap" id="taxonomy" aria-labelledby="taxonomy-title">
+      <div class="taxonomy-heading"><div><span class="section-number mono">01 / The research map</span><h2 id="taxonomy-title">Two ways into<br>agent research.</h2></div><p>Start with what a work contributes.<br>Then explore where an agent acts.</p></div>
+      {{TAXONOMY}}
+      <p class="taxonomy-footnote">Each work has one primary placement. Input modalities, memory, real-time behavior, and collaboration are described in its metadata. Robot-use belongs to the physical action domain. <a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent#13-canonical-research-taxonomy" target="_blank" rel="noopener noreferrer">Read the taxonomy definitions ↗</a></p>
+    </section>
+    <section class="about wrap" id="about" aria-labelledby="about-title"><div><span class="section-number mono">02 / Open research</span><h2 id="about-title">Built for shared discovery.</h2><p>A community-maintained library from OpenEnvision.<br>Help make the map more complete.</p></div><a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent#contributing-and-curation" class="button dark" target="_blank" rel="noopener noreferrer">Contribute on GitHub ↗</a></section>
+    <div class="resource-strip wrap"><a href="https://openenvision.github.io/Awesome-Multimodal-Modeling/"><span class="mono">OpenEnvision Library</span><strong>Multimodal Modeling ↗</strong></a><a href="?collection=skills#library" data-collection="skills"><span class="mono">Reusable procedures</span><strong>Multimodal Agent Skills ↗</strong></a><a href="?collection=related#library" data-collection="related"><span class="mono">Keep exploring</span><strong>Related research libraries ↗</strong></a></div>
+  </main>
+  <footer class="site-footer wrap"><a class="footer-brand" href="https://openenvision.github.io/"><img src="./assets/site/openenvision-mark.png" alt="" width="30" height="30">OpenEnvision</a><p>Awesome Multimodal Agents</p><div><a href="https://openenvision.github.io/">Research hub ↗</a><a href="https://github.com/OpenEnvision/Awesome-Multimodal-Agent/">Source ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <dialog id="entry-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="mono">From the research library</span><button class="icon-button" id="close-dialog" aria-label="Close entry details">×</button></div><div id="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

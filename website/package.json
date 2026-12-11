@@ -1,0 +1,10 @@
+{
+  "name": "openenvision-multimodal-agents-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix .. run build",
+    "dev": "npm --prefix .. run dev"
+  },
+  "engines": { "node": ">=22" }
+}

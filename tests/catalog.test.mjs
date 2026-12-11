@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
 import {parseCatalog,plain} from '../scripts/build-catalog.mjs';
 import {selectEntries,readState,stateSearch,rowHTML,fieldHTML} from '../assets/site/library.js';
 const markdown=fs.readFileSync(new URL('../README.md',import.meta.url),'utf8');
@@ -15,6 +18,36 @@ test('every dated README research entry is included once, with its full metadata
  for(const m of source){const e=research.find(e=>e.title===plain(m[1]));assert.ok(e,m[1]);assert.equal(e.date,m[2]);}
  for(const e of research.filter(e=>e.collection==='systems'))assert.ok(e.fields.some(f=>f.label==='Agent loop'&&f.value.length>30),e.title);
  assert.ok(!research.some(e=>e.title==='Primary evidence:'));
+});
+test('every benchmark specifies its evaluation level',()=>{
+ const benchmarks=catalog.entries.filter(e=>e.collection==='benchmarks');
+ assert.ok(benchmarks.length>0);
+ for(const benchmark of benchmarks) {
+  const levels=benchmark.fields.filter(field=>field.label==='Evaluation level');
+  assert.equal(levels.length,1,benchmark.title);
+  assert.ok(levels[0].value,benchmark.title);
+ }
+});
+test('the pre-build site check detects a stale catalog without a dist directory',t=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'agent-site-check-'));
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const scripts=path.join(root,'scripts');
+ const site=path.join(root,'assets','site');
+ fs.mkdirSync(scripts);
+ fs.mkdirSync(site,{recursive:true});
+ for(const script of ['build-catalog.mjs','check-site.mjs']) {
+  fs.copyFileSync(new URL('../scripts/'+script,import.meta.url),path.join(scripts,script));
+ }
+ const readme=path.join(root,'README.md');
+ fs.writeFileSync(readme,markdown);
+ fs.writeFileSync(path.join(site,'catalog.json'),JSON.stringify(catalog,null,2)+'\n');
+ const check=()=>spawnSync(process.execPath,[path.join(scripts,'check-site.mjs'),'--source-only'],{encoding:'utf8'});
+ const fresh=check();
+ assert.equal(fresh.status,0,fresh.stderr);
+ fs.appendFileSync(readme,'\nNew source text.\n');
+ const stale=check();
+ assert.equal(stale.status,1,stale.stderr);
+ assert.match(stale.stderr,/catalog is out of date/);
 });
 test('resource tables and nested engineering sections are captured',()=>{
  assert.ok(catalog.entries.find(e=>e.title==='Skills Over MCP'&&e.collection==='skills'));
