@@ -259,6 +259,9 @@ For learned visual research and tool-use policies, see [Vision-DeepResearch](#vi
 
 The agent acts by selecting evidence, invoking analysis or retrieval tools, updating memory, and deciding what to inspect next.
 
+- **Programmatic Multimodal Memory: Learning to Read Long Videos with Code** [![arXiv 2611.41408](https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg)](https://arxiv.org/abs/2611.41408) [![Project](https://img.shields.io/badge/Project-Page-2563eb.svg)](https://shadow-weave.github.io/PMM/) [![Code](https://img.shields.io/badge/Code-GitHub-16a34a.svg?logo=github)](https://github.com/Shadow-Weave/PMM)  
+  *2026-11 · Preprint* — **Modalities:** Video; Language — **Capabilities:** Perceive/retrieve; Plan/reason; Use tools/control; Remember; Verify/reflect — **Temporal:** Long-horizon — **Participants:** Single agent  
+  **Agent loop:** Python search returns candidate timestamps that guide frame inspection. The visual submodel identifies a promising window, which the root rechecks before answering
 - **REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verification in Long-Video Question Answering** [![arXiv 2608.08612](https://img.shields.io/badge/arXiv-2608.08612-b31b1b.svg)](https://arxiv.org/abs/2608.08612)  
   *2026-08 · Preprint* — **Modalities:** Video; Language; Structured data — **Capabilities:** Perceive/retrieve; Plan/reason; Use tools/control; Remember; Verify/reflect — **Temporal:** Long-horizon — **Participants:** Single agent  
   **Agent loop:** A rubric checks whether retrieved video evidence is sufficient, identifies missing clues, and makes targeted re-retrieval alter the next reasoning and answer decision
