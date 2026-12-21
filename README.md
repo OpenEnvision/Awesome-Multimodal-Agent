@@ -1353,6 +1353,9 @@ Bundled creative benchmarks remain with their primary contributions: PROS-Bench 
 
 ### 6.3 Conversation and Social Interaction
 
+- **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** [![arXiv 2612.30293](https://img.shields.io/badge/arXiv-2612.30293-b31b1b.svg)](https://arxiv.org/abs/2612.30293) [![Project](https://img.shields.io/badge/Project-Page-2563eb.svg)](https://sunggukcha.github.io/aicc-bench/) [![Dataset](https://img.shields.io/badge/Dataset-Data-f59e0b.svg)](https://huggingface.co/datasets/sungguk/aicc-bench)  
+  *2026-12 · Preprint* — **Type:** Full-duplex retrieval benchmark — **Modalities / environment:** Spoken calls, retrieved text and spoken responses — **Evaluation level:** Multi-turn replay  
+  **Evaluates:** On 932 held-out English calls, scores the need to search given earlier results and spoken answer accuracy at 5 seconds, 10 seconds and the next caller turn
 - **HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models** [![arXiv 2612.08536](https://img.shields.io/badge/arXiv-2612.08536-b31b1b.svg)](https://arxiv.org/abs/2612.08536)  
   *2026-12 · Preprint* — **Type:** Full-duplex behavior and factuality benchmark — **Modalities / environment:** Scripted audio and dialogue; Time-aligned evidence; Spoken responses — **Evaluation level:** Matched-pair replay  
   **Evaluates:** On 2,000 English and Chinese samples, separately scores whether claims are supported and whether the model should speak, stop, or remain silent
