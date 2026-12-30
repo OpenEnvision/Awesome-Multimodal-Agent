@@ -22,7 +22,7 @@
       "label": "Models & components",
       "fullName": "Agent Models, Policies, and Components",
       "description": "Interactive models, action policies, memory, and reusable components.",
-      "count": 78
+      "count": 79
     },
     {
       "number": 5,
@@ -163,7 +163,7 @@
       "level": 3,
       "collection": "models",
       "parent": "models",
-      "count": 37
+      "count": 38
     },
     {
       "id": "models/4-3",
@@ -11173,7 +11173,7 @@
       "anchor": null
     },
     {
-      "id": "4b64f50f9489631a",
+      "id": "31249853c0661206",
       "collection": "models",
       "section": "models/4-2",
       "path": [
@@ -11184,6 +11184,79 @@
       ],
       "sourceLine": 749,
       "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L749",
+      "title": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+      "date": "2026-12",
+      "year": 2026,
+      "venue": "Preprint",
+      "notes": "Retains a visual key for a briefly highlighted job and selects its report after the rows move",
+      "tasks": "",
+      "resources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.44286"
+        },
+        {
+          "label": "Code",
+          "url": "https://huggingface.co/sungguk/TickCUA-0.2M"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/sungguk/TickCUA-Boards"
+        },
+        {
+          "label": "Demo",
+          "url": "https://sunggukcha.github.io/tickcua/"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Title",
+          "value": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters"
+        },
+        {
+          "label": "First public release",
+          "value": "2026-12"
+        },
+        {
+          "label": "Publication status",
+          "value": "Preprint"
+        },
+        {
+          "label": "Artifact",
+          "value": "GUI action policy",
+          "links": []
+        },
+        {
+          "label": "Role",
+          "value": "Retains a visual key for a briefly highlighted job and selects its report after the rows move",
+          "links": []
+        },
+        {
+          "label": "Modalities / channels",
+          "value": "RGB screen stream and one of four command IDs",
+          "links": []
+        },
+        {
+          "label": "Canonical placement",
+          "value": "The paper evaluates a learned wait-or-click policy on fixed-column lists. Reversing the alerts changes the required click on an identical final screen.",
+          "links": []
+        }
+      ],
+      "kind": "Research entry",
+      "anchor": null
+    },
+    {
+      "id": "4b64f50f9489631a",
+      "collection": "models",
+      "section": "models/4-2",
+      "path": [
+        "Action Models and Generalist Policies"
+      ],
+      "ancestors": [
+        "models/4-2"
+      ],
+      "sourceLine": 752,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L752",
       "title": "NVIDIA Isaac GR00T 2",
       "date": "2026-11",
       "year": 2026,
@@ -11243,8 +11316,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 752,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L752",
+      "sourceLine": 755,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L755",
       "title": "GPT-6.2 Astra and Sol",
       "date": "2026-11",
       "year": 2026,
@@ -11308,8 +11381,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 755,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L755",
+      "sourceLine": 758,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L758",
       "title": "Mage-VL-Cowork: A Full Training Recipe to Learn Hybrid Computer Use From Evolved Harnesses",
       "date": "2026-10",
       "year": 2026,
@@ -11373,8 +11446,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 758,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L758",
+      "sourceLine": 761,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L761",
       "title": "Agentic World Action Models (AW-0)",
       "date": "2026-10",
       "year": 2026,
@@ -11438,8 +11511,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 761,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L761",
+      "sourceLine": 764,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L764",
       "title": "GreenWAM: A World Foundation Model for Robotics",
       "date": "2026-10",
       "year": 2026,
@@ -11507,8 +11580,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 764,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L764",
+      "sourceLine": 767,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L767",
       "title": "Praxis-1",
       "date": "2026-09",
       "year": 2026,
@@ -11580,8 +11653,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 767,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L767",
+      "sourceLine": 770,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L770",
       "title": "BlueLM-GUI Technical Report: A Real-Device-Centric Flywheel for Self-Improving Mobile GUI Agents",
       "date": "2026-09",
       "year": 2026,
@@ -11641,8 +11714,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 770,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L770",
+      "sourceLine": 773,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L773",
       "title": "Qwen-CUA: Native Computer Use for (almost) Everything",
       "date": "2026-08",
       "year": 2026,
@@ -11702,8 +11775,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 773,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L773",
+      "sourceLine": 776,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L776",
       "title": "WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN",
       "date": "2026-08",
       "year": 2026,
@@ -11763,8 +11836,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 776,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L776",
+      "sourceLine": 779,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L779",
       "title": "Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence",
       "date": "2026-08",
       "year": 2026,
@@ -11824,8 +11897,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 779,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L779",
+      "sourceLine": 782,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L782",
       "title": "RoboTTT: Context Scaling for Robot Policies",
       "date": "2026-07",
       "year": 2026,
@@ -11889,8 +11962,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 782,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L782",
+      "sourceLine": 785,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L785",
       "title": "Qwen-UI-Agent Technical Report: Toward Next-Generation Real-World Centric Foundation GUI Agents",
       "date": "2026-07",
       "year": 2026,
@@ -11950,8 +12023,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 785,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L785",
+      "sourceLine": 788,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L788",
       "title": "π0.7: A Steerable Model with Emergent Capabilities",
       "date": "2026-04",
       "year": 2026,
@@ -12015,8 +12088,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 788,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L788",
+      "sourceLine": 791,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L791",
       "title": "Mobile-Agent-v3.5: Multi-platform Fundamental GUI Agents (GUI-Owl-1.5)",
       "date": "2026-02",
       "year": 2026,
@@ -12080,8 +12153,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 791,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L791",
+      "sourceLine": 794,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L794",
       "title": "OmniActor",
       "date": "2025-09",
       "year": 2025,
@@ -12141,8 +12214,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 794,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L794",
+      "sourceLine": 797,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L797",
       "title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning",
       "date": "2025-09",
       "year": 2025,
@@ -12215,8 +12288,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 797,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L797",
+      "sourceLine": 800,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L800",
       "title": "OmniVTLA",
       "date": "2025-08",
       "year": 2025,
@@ -12276,8 +12349,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 800,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L800",
+      "sourceLine": 803,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L803",
       "title": "OpenCUA: Open Foundations for Computer-Use Agents",
       "date": "2025-08",
       "year": 2025,
@@ -12349,8 +12422,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 803,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L803",
+      "sourceLine": 806,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L806",
       "title": "SmolVLA",
       "date": "2025-06",
       "year": 2025,
@@ -12414,8 +12487,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 806,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L806",
+      "sourceLine": 809,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L809",
       "title": "π0.5",
       "date": "2025-04",
       "year": 2025,
@@ -12489,8 +12562,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 810,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L810",
+      "sourceLine": 813,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L813",
       "title": "Gemini Robotics",
       "date": "2025-03",
       "year": 2025,
@@ -12559,8 +12632,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 813,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L813",
+      "sourceLine": 816,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L816",
       "title": "GR00T N1",
       "date": "2025-03",
       "year": 2025,
@@ -12644,8 +12717,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 818,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L818",
+      "sourceLine": 821,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L821",
       "title": "Magma",
       "date": "2025-02",
       "year": 2025,
@@ -12713,8 +12786,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 821,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L821",
+      "sourceLine": 824,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L824",
       "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
       "date": "2025-01",
       "year": 2025,
@@ -12783,8 +12856,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 824,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L824",
+      "sourceLine": 827,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L827",
       "title": "π0",
       "date": "2024-10",
       "year": 2024,
@@ -12848,8 +12921,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 827,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L827",
+      "sourceLine": 830,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L830",
       "title": "OpenVLA",
       "date": "2024-06",
       "year": 2024,
@@ -12913,8 +12986,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 830,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L830",
+      "sourceLine": 833,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L833",
       "title": "Octo",
       "date": "2024-05",
       "year": 2024,
@@ -12978,8 +13051,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 833,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L833",
+      "sourceLine": 836,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L836",
       "title": "3D-VLA",
       "date": "2024-03",
       "year": 2024,
@@ -13043,8 +13116,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 836,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L836",
+      "sourceLine": 839,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L839",
       "title": "RT-H",
       "date": "2024-03",
       "year": 2024,
@@ -13108,8 +13181,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 839,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L839",
+      "sourceLine": 842,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L842",
       "title": "Interactive Agent Foundation Model",
       "date": "2024-02",
       "year": 2024,
@@ -13169,8 +13242,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 842,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L842",
+      "sourceLine": 845,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L845",
       "title": "RoboFlamingo",
       "date": "2023-11",
       "year": 2023,
@@ -13238,8 +13311,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 845,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L845",
+      "sourceLine": 848,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L848",
       "title": "RT-2",
       "date": "2023-07",
       "year": 2023,
@@ -13303,8 +13376,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 848,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L848",
+      "sourceLine": 851,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L851",
       "title": "RoboCat",
       "date": "2023-06",
       "year": 2023,
@@ -13368,8 +13441,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 851,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L851",
+      "sourceLine": 854,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L854",
       "title": "PaLM-E",
       "date": "2023-03",
       "year": 2023,
@@ -13433,8 +13506,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 854,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L854",
+      "sourceLine": 857,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L857",
       "title": "RT-1",
       "date": "2022-12",
       "year": 2022,
@@ -13498,8 +13571,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 857,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L857",
+      "sourceLine": 860,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L860",
       "title": "VIMA",
       "date": "2022-10",
       "year": 2022,
@@ -13563,8 +13636,8 @@
       "ancestors": [
         "models/4-2"
       ],
-      "sourceLine": 860,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L860",
+      "sourceLine": 863,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L863",
       "title": "Gato",
       "date": "2022-05",
       "year": 2022,
@@ -13624,8 +13697,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 866,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L866",
+      "sourceLine": 869,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L869",
       "title": "FAR-1: a robotics-native omni-model",
       "date": "2026-12",
       "year": 2026,
@@ -13689,8 +13762,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 869,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L869",
+      "sourceLine": 872,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L872",
       "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
       "date": "2026-12",
       "year": 2026,
@@ -13750,8 +13823,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 872,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L872",
+      "sourceLine": 875,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L875",
       "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
       "date": "2026-12",
       "year": 2026,
@@ -13815,8 +13888,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 875,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L875",
+      "sourceLine": 878,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L878",
       "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents (NightWatch)",
       "date": "2026-11",
       "year": 2026,
@@ -13880,8 +13953,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 878,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L878",
+      "sourceLine": 881,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L881",
       "title": "Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents",
       "date": "2026-10",
       "year": 2026,
@@ -13945,8 +14018,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 881,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L881",
+      "sourceLine": 884,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L884",
       "title": "EchoPath: Execution-Level Replayable Memory for GUI Agents",
       "date": "2026-09",
       "year": 2026,
@@ -14006,8 +14079,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 884,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L884",
+      "sourceLine": 887,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L887",
       "title": "MEMO: Multimodal Evidence Memory Organization for Long-Horizon LLM Agents",
       "date": "2026-09",
       "year": 2026,
@@ -14067,8 +14140,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 887,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L887",
+      "sourceLine": 890,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L890",
       "title": "AVA-Encoder: Towards Agent-Native Video Representation Learning",
       "date": "2026-08",
       "year": 2026,
@@ -14128,8 +14201,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 890,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L890",
+      "sourceLine": 893,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L893",
       "title": "StepReflect: Structured UI Transition Reflection for Mobile GUI Agents",
       "date": "2026-08",
       "year": 2026,
@@ -14189,8 +14262,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 893,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L893",
+      "sourceLine": 896,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L896",
       "title": "ToolArtist",
       "date": "2026-08",
       "year": 2026,
@@ -14250,8 +14323,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 896,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L896",
+      "sourceLine": 899,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L899",
       "title": "V-Mem: Modality-Routed Retrieval for Long-Term Multimodal Agentic Memory",
       "date": "2026-08",
       "year": 2026,
@@ -14315,8 +14388,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 899,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L899",
+      "sourceLine": 902,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L902",
       "title": "PMMC: Prospective Multimodal Memory Compilation for Long-Term LVLM Agents",
       "date": "2026-08",
       "year": 2026,
@@ -14376,8 +14449,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 902,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L902",
+      "sourceLine": 905,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L905",
       "title": "Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments",
       "date": "2026-08",
       "year": 2026,
@@ -14437,8 +14510,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 905,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L905",
+      "sourceLine": 908,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L908",
       "title": "StreamSoccer: Event-Driven Memory for Streaming Soccer Commentary",
       "date": "2026-08",
       "year": 2026,
@@ -14498,8 +14571,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 908,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L908",
+      "sourceLine": 911,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L911",
       "title": "Parametric Multimodal User Memory: Storing What Captions Cannot Carry",
       "date": "2026-07",
       "year": 2026,
@@ -14563,8 +14636,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 911,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L911",
+      "sourceLine": 914,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L914",
       "title": "MMA: Multimodal Memory Agent",
       "date": "2026-02",
       "year": 2026,
@@ -14628,8 +14701,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 914,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L914",
+      "sourceLine": 917,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L917",
       "title": "Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection",
       "date": "2024-12",
       "year": 2024,
@@ -14693,8 +14766,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 917,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L917",
+      "sourceLine": 920,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L920",
       "title": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
       "date": "2024-10",
       "year": 2024,
@@ -14762,8 +14835,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 920,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L920",
+      "sourceLine": 923,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L923",
       "title": "OmniParser for Pure Vision Based GUI Agent",
       "date": "2024-08",
       "year": 2024,
@@ -14827,8 +14900,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 923,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L923",
+      "sourceLine": 926,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L926",
       "title": "SpatialVLM",
       "date": "2024-01",
       "year": 2024,
@@ -14892,8 +14965,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 926,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L926",
+      "sourceLine": 929,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L929",
       "title": "MultiPLY",
       "date": "2024-01",
       "year": 2024,
@@ -14957,8 +15030,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 929,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L929",
+      "sourceLine": 932,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L932",
       "title": "LLaVA-Plus",
       "date": "2023-11",
       "year": 2023,
@@ -15026,8 +15099,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 932,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L932",
+      "sourceLine": 935,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L935",
       "title": "ConceptGraphs",
       "date": "2023-09",
       "year": 2023,
@@ -15096,8 +15169,8 @@
       "ancestors": [
         "models/4-3"
       ],
-      "sourceLine": 935,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L935",
+      "sourceLine": 938,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L938",
       "title": "REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction",
       "date": "2023-06",
       "year": 2023,
@@ -15165,8 +15238,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 947,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L947",
+      "sourceLine": 950,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L950",
       "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
       "date": "2026-12",
       "year": 2026,
@@ -15225,8 +15298,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 950,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L950",
+      "sourceLine": 953,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L953",
       "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
       "date": "2026-11",
       "year": 2026,
@@ -15285,8 +15358,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 953,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L953",
+      "sourceLine": 956,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L956",
       "title": "Screenshots or Tools? Eliciting Tool Use and Managing Multimodal Context in Hybrid GUI-MCP Computer-Use Agents",
       "date": "2026-08",
       "year": 2026,
@@ -15341,8 +15414,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 956,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L956",
+      "sourceLine": 959,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L959",
       "title": "GenRouter: Unified Workflow Routing for Agentic Image Generation",
       "date": "2026-08",
       "year": 2026,
@@ -15401,8 +15474,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 959,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L959",
+      "sourceLine": 962,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L962",
       "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
       "date": "2026-07",
       "year": 2026,
@@ -15457,8 +15530,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 962,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L962",
+      "sourceLine": 965,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L965",
       "title": "Knowledge-Centric Agents for Workflow Generation in ComfyUI",
       "date": "2026-07",
       "year": 2026,
@@ -15513,8 +15586,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 965,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L965",
+      "sourceLine": 968,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L968",
       "title": "Harness VLA / RPent: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
       "date": "2026-07",
       "year": 2026,
@@ -15577,8 +15650,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 968,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L968",
+      "sourceLine": 971,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L971",
       "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
       "date": "2026-07",
       "year": 2026,
@@ -15641,8 +15714,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 971,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L971",
+      "sourceLine": 974,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L974",
       "title": "Claude plays robotics",
       "date": "2026-07",
       "year": 2026,
@@ -15697,8 +15770,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 974,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L974",
+      "sourceLine": 977,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L977",
       "title": "Silent Failures in Multimodal Agentic Search:A Diagnostic Taxonomy and Cross-Judge Evaluation",
       "date": "2026-07",
       "year": 2026,
@@ -15762,8 +15835,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 977,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L977",
+      "sourceLine": 980,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L980",
       "title": "Qwen-Image-Agent: Bridging the Context Gap in Real-World Image Generation",
       "date": "2026-06",
       "year": 2026,
@@ -15818,8 +15891,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 980,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L980",
+      "sourceLine": 983,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L983",
       "title": "Guava: An Effective and Universal Harness for Embodied Manipulation",
       "date": "2026-06",
       "year": 2026,
@@ -15878,8 +15951,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 983,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L983",
+      "sourceLine": 986,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L986",
       "title": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
       "date": "2026-06",
       "year": 2026,
@@ -15938,8 +16011,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 986,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L986",
+      "sourceLine": 989,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L989",
       "title": "Do Multimodal Agents Really Benefit from Tool Use? A Systematic Study of Capability Gains",
       "date": "2026-06",
       "year": 2026,
@@ -15994,8 +16067,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 989,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L989",
+      "sourceLine": 992,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L992",
       "title": "GenClaw: Code-Driven Agentic Image Generation",
       "date": "2026-05",
       "year": 2026,
@@ -16050,8 +16123,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 992,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L992",
+      "sourceLine": 995,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L995",
       "title": "Enabling Extensible Embodied Capabilities with Tools",
       "date": "2026-05",
       "year": 2026,
@@ -16110,8 +16183,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 995,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L995",
+      "sourceLine": 998,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L998",
       "title": "WebVIA: Webpage Generation Benchmark and Multimodal Agentic Framework for Visually Rich Webpages",
       "date": "2025-11",
       "year": 2025,
@@ -16166,8 +16239,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 998,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L998",
+      "sourceLine": 1001,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1001",
       "title": "PresentAgent",
       "date": "2025-07",
       "year": 2025,
@@ -16226,8 +16299,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1001,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1001",
+      "sourceLine": 1004,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1004",
       "title": "DesignCoder: Hierarchy-Aware and Self-Correcting UI Code Generation with Large Language Models",
       "date": "2025-06",
       "year": 2025,
@@ -16282,8 +16355,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1004,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1004",
+      "sourceLine": 1007,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1007",
       "title": "PPTAgent: Generating and Evaluating Presentations Beyond Text-to-Slides",
       "date": "2025-01",
       "year": 2025,
@@ -16338,8 +16411,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1007,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1007",
+      "sourceLine": 1010,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1010",
       "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
       "date": "2024-09",
       "year": 2024,
@@ -16402,8 +16475,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1010,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1010",
+      "sourceLine": 1013,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1013",
       "title": "Set-of-Mark Prompting",
       "date": "2023-10",
       "year": 2023,
@@ -16462,8 +16535,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1013,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1013",
+      "sourceLine": 1016,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1016",
       "title": "ControlLLM",
       "date": "2023-10",
       "year": 2023,
@@ -16522,8 +16595,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1016,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1016",
+      "sourceLine": 1019,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1019",
       "title": "MusicAgent",
       "date": "2023-10",
       "year": 2023,
@@ -16582,8 +16655,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1019,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1019",
+      "sourceLine": 1022,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1022",
       "title": "SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning",
       "date": "2023-07",
       "year": 2023,
@@ -16642,8 +16715,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1022,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1022",
+      "sourceLine": 1025,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1025",
       "title": "GPT4Tools",
       "date": "2023-05",
       "year": 2023,
@@ -16702,8 +16775,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1025,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1025",
+      "sourceLine": 1028,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1028",
       "title": "Chameleon",
       "date": "2023-04",
       "year": 2023,
@@ -16762,8 +16835,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1028,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1028",
+      "sourceLine": 1031,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1031",
       "title": "HuggingGPT",
       "date": "2023-03",
       "year": 2023,
@@ -16822,8 +16895,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1031,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1031",
+      "sourceLine": 1034,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1034",
       "title": "MM-REACT",
       "date": "2023-03",
       "year": 2023,
@@ -16882,8 +16955,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1034,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1034",
+      "sourceLine": 1037,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1037",
       "title": "ViperGPT",
       "date": "2023-03",
       "year": 2023,
@@ -16942,8 +17015,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1037,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1037",
+      "sourceLine": 1040,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1040",
       "title": "VisProg",
       "date": "2022-11",
       "year": 2022,
@@ -17002,8 +17075,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1040,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1040",
+      "sourceLine": 1043,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1043",
       "title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
       "date": "2022-09",
       "year": 2022,
@@ -17066,8 +17139,8 @@
       "ancestors": [
         "methods/5-1"
       ],
-      "sourceLine": 1043,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1043",
+      "sourceLine": 1046,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1046",
       "title": "Socratic Models",
       "date": "2022-04",
       "year": 2022,
@@ -17126,8 +17199,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1049,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1049",
+      "sourceLine": 1052,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1052",
       "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
       "date": "2026-12",
       "year": 2026,
@@ -17186,8 +17259,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1052,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1052",
+      "sourceLine": 1055,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1055",
       "title": "Grounded Policy Learning for Computer Use Agents",
       "date": "2026-12",
       "year": 2026,
@@ -17250,8 +17323,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1055,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1055",
+      "sourceLine": 1058,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1058",
       "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
       "date": "2026-12",
       "year": 2026,
@@ -17310,8 +17383,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1058,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1058",
+      "sourceLine": 1061,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1061",
       "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
       "date": "2026-12",
       "year": 2026,
@@ -17366,8 +17439,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1061,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1061",
+      "sourceLine": 1064,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1064",
       "title": "Evolving Agent Interfaces (Agent S4)",
       "date": "2026-10",
       "year": 2026,
@@ -17431,8 +17504,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1064,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1064",
+      "sourceLine": 1067,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1067",
       "title": "From Interaction Traces to Persistent Skills: Online Evolution for Computer-Use Agents",
       "date": "2026-09",
       "year": 2026,
@@ -17491,8 +17564,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1067,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1067",
+      "sourceLine": 1070,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1070",
       "title": "ToolVision: Learning When and How to Use Visual Tools with Capability-Aligned Supervision",
       "date": "2026-08",
       "year": 2026,
@@ -17547,8 +17620,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1070,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1070",
+      "sourceLine": 1073,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1073",
       "title": "OpenVisTool: An Open Recipe for Synthesizing Instructive Visual Tool-Use Trajectories",
       "date": "2026-08",
       "year": 2026,
@@ -17603,8 +17676,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1073,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1073",
+      "sourceLine": 1076,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1076",
       "title": "What to Edit Next: Visually Aligned Image-Editing Follow-Up Suggestions in Conversational Systems",
       "date": "2026-08",
       "year": 2026,
@@ -17659,8 +17732,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1076,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1076",
+      "sourceLine": 1079,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1079",
       "title": "iARCS: Iterative Agentic RL for Controllable 3D Scene Generation",
       "date": "2026-08",
       "year": 2026,
@@ -17715,8 +17788,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1079,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1079",
+      "sourceLine": 1082,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1082",
       "title": "Zetta $ζ$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence",
       "date": "2026-08",
       "year": 2026,
@@ -17779,8 +17852,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1082,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1082",
+      "sourceLine": 1085,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1085",
       "title": "Self-Evolving Embodied Agents via Skill-Harness Evolution",
       "date": "2026-08",
       "year": 2026,
@@ -17835,8 +17908,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1085,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1085",
+      "sourceLine": 1088,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1088",
       "title": "AgenticRobotics: You Don't Need To Stay in The Loop",
       "date": "2026-08",
       "year": 2026,
@@ -17891,8 +17964,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1088,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1088",
+      "sourceLine": 1091,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1091",
       "title": "Plans You Can Check: Verifier-Grounded Learning of an Open-Weight Planner for Executable Video-Editing (RefineCut)",
       "date": "2026-08",
       "year": 2026,
@@ -17955,8 +18028,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1091,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1091",
+      "sourceLine": 1094,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1094",
       "title": "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
       "date": "2026-08",
       "year": 2026,
@@ -18019,8 +18092,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1094,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1094",
+      "sourceLine": 1097,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1097",
       "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
       "date": "2026-07",
       "year": 2026,
@@ -18075,8 +18148,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1097,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1097",
+      "sourceLine": 1100,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1100",
       "title": "VideoWeaver: Evaluating and Evolving Skills for Agentic Long Video Generation",
       "date": "2026-06",
       "year": 2026,
@@ -18135,8 +18208,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1100,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1100",
+      "sourceLine": 1103,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1103",
       "title": "MemoGen: Can Past Experience Improve Future Text-to-Image Generation?",
       "date": "2026-06",
       "year": 2026,
@@ -18195,8 +18268,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1103,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1103",
+      "sourceLine": 1106,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1106",
       "title": "OctoT2I: A Self-Evolving Agentic Text-to-Image Router",
       "date": "2026-06",
       "year": 2026,
@@ -18255,8 +18328,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1106,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1106",
+      "sourceLine": 1109,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1109",
       "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
       "date": "2026-06",
       "year": 2026,
@@ -18319,8 +18392,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1109,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1109",
+      "sourceLine": 1112,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1112",
       "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
       "date": "2026-06",
       "year": 2026,
@@ -18383,8 +18456,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1112,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1112",
+      "sourceLine": 1115,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1115",
       "title": "Playful Agentic Robot Learning",
       "date": "2026-06",
       "year": 2026,
@@ -18447,8 +18520,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1115,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1115",
+      "sourceLine": 1118,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1118",
       "title": "Task-Focused Memorization for Multimodal Agents",
       "date": "2026-05",
       "year": 2026,
@@ -18503,8 +18576,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1118,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1118",
+      "sourceLine": 1121,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1121",
       "title": "GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation",
       "date": "2026-05",
       "year": 2026,
@@ -18567,8 +18640,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1121,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1121",
+      "sourceLine": 1124,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1124",
       "title": "EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents",
       "date": "2026-05",
       "year": 2026,
@@ -18631,8 +18704,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1124,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1124",
+      "sourceLine": 1127,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1127",
       "title": "Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies",
       "date": "2026-05",
       "year": 2026,
@@ -18687,8 +18760,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1127,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1127",
+      "sourceLine": 1130,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1130",
       "title": "Vision-DeepResearch: Incentivizing DeepResearch Capability in Multimodal Large Language Models",
       "date": "2026-01",
       "year": 2026,
@@ -18747,8 +18820,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1130,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1130",
+      "sourceLine": 1133,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1133",
       "title": "Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs (VISTA-Gym / VISTA-R1)",
       "date": "2025-11",
       "year": 2025,
@@ -18807,8 +18880,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1133,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1133",
+      "sourceLine": 1136,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1136",
       "title": "DeepEyesV2: Toward Agentic Multimodal Model",
       "date": "2025-11",
       "year": 2025,
@@ -18867,8 +18940,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1136,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1136",
+      "sourceLine": 1139,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1139",
       "title": "Scaling Agents for Computer Use (Agent S3 / BJudge)",
       "date": "2025-10",
       "year": 2025,
@@ -18942,8 +19015,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1140,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1140",
+      "sourceLine": 1143,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1143",
       "title": "Process-Supervised Reinforcement Learning for Interactive Multimodal Tool-Use Agents",
       "date": "2025-09",
       "year": 2025,
@@ -18998,8 +19071,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1143,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1143",
+      "sourceLine": 1146,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1146",
       "title": "Self-Improving Embodied Foundation Models",
       "date": "2025-09",
       "year": 2025,
@@ -19058,8 +19131,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1146,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1146",
+      "sourceLine": 1149,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1149",
       "title": "SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience",
       "date": "2025-08",
       "year": 2025,
@@ -19118,8 +19191,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1149,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1149",
+      "sourceLine": 1152,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1152",
       "title": "VisualToolAgent (VisTA)",
       "date": "2025-05",
       "year": 2025,
@@ -19178,8 +19251,8 @@
       "ancestors": [
         "methods/5-2"
       ],
-      "sourceLine": 1152,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1152",
+      "sourceLine": 1155,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1155",
       "title": "DeepEyes",
       "date": "2025-05",
       "year": 2025,
@@ -19248,8 +19321,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1159,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1159",
+      "sourceLine": 1162,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1162",
       "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
       "date": "2026-12",
       "year": 2026,
@@ -19304,8 +19377,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1162,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1162",
+      "sourceLine": 1165,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1165",
       "title": "DONK: Multiplayer World Models with Generative World State",
       "date": "2026-12",
       "year": 2026,
@@ -19368,8 +19441,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1165,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1165",
+      "sourceLine": 1168,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1168",
       "title": "Genie 4: A New Generation of World Simulation",
       "date": "2026-10",
       "year": 2026,
@@ -19433,8 +19506,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1168,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1168",
+      "sourceLine": 1171,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1171",
       "title": "WM-R1: Training GUI Agents to Reason and leverage World Models with Reinforcement Learning",
       "date": "2026-08",
       "year": 2026,
@@ -19493,8 +19566,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1171,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1171",
+      "sourceLine": 1174,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1174",
       "title": "World Action Planner",
       "date": "2026-07",
       "year": 2026,
@@ -19553,8 +19626,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1174,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1174",
+      "sourceLine": 1177,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1177",
       "title": "Cosmos 3: Omnimodal World Models for Physical AI",
       "date": "2026-05",
       "year": 2026,
@@ -19622,8 +19695,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1177,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1177",
+      "sourceLine": 1180,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1180",
       "title": "Agentic Self-Evolutionary Replanning for Embodied Navigation",
       "date": "2026-03",
       "year": 2026,
@@ -19678,8 +19751,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1180,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1180",
+      "sourceLine": 1183,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1183",
       "title": "RISE: Self-Improving Robot Policy with Compositional World Model",
       "date": "2026-02",
       "year": 2026,
@@ -19734,8 +19807,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1183,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1183",
+      "sourceLine": 1186,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1186",
       "title": "VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model",
       "date": "2026-02",
       "year": 2026,
@@ -19798,8 +19871,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1186,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1186",
+      "sourceLine": 1189,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1189",
       "title": "Genie 3: A New Frontier for World Models",
       "date": "2025-08",
       "year": 2025,
@@ -19863,8 +19936,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1189,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1189",
+      "sourceLine": 1192,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1192",
       "title": "V-JEPA 2-AC",
       "date": "2025-06",
       "year": 2025,
@@ -19923,8 +19996,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1192,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1192",
+      "sourceLine": 1195,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1195",
       "title": "COMBO: Compositional World Models for Embodied Multi-Agent Cooperation",
       "date": "2024-04",
       "year": 2024,
@@ -19987,8 +20060,8 @@
       "ancestors": [
         "methods/5-3"
       ],
-      "sourceLine": 1195,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1195",
+      "sourceLine": 1198,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1198",
       "title": "DreamerV3",
       "date": "2023-01",
       "year": 2023,
@@ -20051,8 +20124,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1201,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1201",
+      "sourceLine": 1204,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1204",
       "title": "Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication",
       "date": "2026-11",
       "year": 2026,
@@ -20107,8 +20180,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1204,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1204",
+      "sourceLine": 1207,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1207",
       "title": "MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents",
       "date": "2026-10",
       "year": 2026,
@@ -20163,8 +20236,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1207,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1207",
+      "sourceLine": 1210,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1210",
       "title": "CoLA: Multi-VLA Coordination via Learned Adapters",
       "date": "2026-10",
       "year": 2026,
@@ -20219,8 +20292,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1210,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1210",
+      "sourceLine": 1213,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1213",
       "title": "Spine-Branch Coordination for Multi-agent Computer Use",
       "date": "2026-08",
       "year": 2026,
@@ -20279,8 +20352,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1213,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1213",
+      "sourceLine": 1216,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1216",
       "title": "EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents",
       "date": "2024-10",
       "year": 2024,
@@ -20343,8 +20416,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1216,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1216",
+      "sourceLine": 1219,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1219",
       "title": "Conversational Language Models for Human-in-the-Loop Multi-Robot Coordination",
       "date": "2024-02",
       "year": 2024,
@@ -20399,8 +20472,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1219,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1219",
+      "sourceLine": 1222,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1222",
       "title": "SpeechAgents",
       "date": "2024-01",
       "year": 2024,
@@ -20459,8 +20532,8 @@
       "ancestors": [
         "methods/5-4"
       ],
-      "sourceLine": 1222,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1222",
+      "sourceLine": 1225,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1225",
       "title": "Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners",
       "date": "2023-07",
       "year": 2023,
@@ -20523,8 +20596,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1240,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1240",
+      "sourceLine": 1243,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1243",
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
       "date": "2026-12",
       "year": 2026,
@@ -20584,8 +20657,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1243,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1243",
+      "sourceLine": 1246,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1246",
       "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
       "date": "2026-12",
       "year": 2026,
@@ -20653,8 +20726,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1246,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1246",
+      "sourceLine": 1249,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1249",
       "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
       "date": "2026-12",
       "year": 2026,
@@ -20718,8 +20791,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1249,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1249",
+      "sourceLine": 1252,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1252",
       "title": "Omni-Workspace: Benchmarking Omni-Modal AI Assistants on Multimodal Workspace Tasks",
       "date": "2026-11",
       "year": 2026,
@@ -20779,8 +20852,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1252,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1252",
+      "sourceLine": 1255,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1255",
       "title": "VisSearch-Bench: Evaluating Long Horizon Visual Search in Multimodal Agents",
       "date": "2026-11",
       "year": 2026,
@@ -20848,8 +20921,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1255,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1255",
+      "sourceLine": 1258,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1258",
       "title": "StreamArena",
       "date": "2026-08",
       "year": 2026,
@@ -20909,8 +20982,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1258,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1258",
+      "sourceLine": 1261,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1261",
       "title": "TVIR",
       "date": "2026-06",
       "year": 2026,
@@ -20970,8 +21043,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1261,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1261",
+      "sourceLine": 1264,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1264",
       "title": "WorldMemArena: Evaluating Multimodal Agent Memory Through Action-World Interaction",
       "date": "2026-05",
       "year": 2026,
@@ -21043,8 +21116,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1264,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1264",
+      "sourceLine": 1267,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1267",
       "title": "MMOU",
       "date": "2026-03",
       "year": 2026,
@@ -21104,8 +21177,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1267,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1267",
+      "sourceLine": 1270,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1270",
       "title": "RIVER",
       "date": "2026-03",
       "year": 2026,
@@ -21169,8 +21242,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1270,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1270",
+      "sourceLine": 1273,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1273",
       "title": "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections (MADQA)",
       "date": "2026-03",
       "year": 2026,
@@ -21238,8 +21311,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1273,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1273",
+      "sourceLine": 1276,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1276",
       "title": "OmniGAIA: Towards Native Omni-Modal AI Agents",
       "date": "2026-02",
       "year": 2026,
@@ -21307,8 +21380,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1276,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1276",
+      "sourceLine": 1279,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1279",
       "title": "MMDeepResearch-Bench: A Benchmark for Multimodal Deep Research Agents",
       "date": "2026-01",
       "year": 2026,
@@ -21376,8 +21449,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1279,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1279",
+      "sourceLine": 1282,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1282",
       "title": "LongShOTBench",
       "date": "2025-12",
       "year": 2025,
@@ -21441,8 +21514,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1282,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1282",
+      "sourceLine": 1285,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1285",
       "title": "M3-Bench",
       "date": "2025-11",
       "year": 2025,
@@ -21506,8 +21579,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1285,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1285",
+      "sourceLine": 1288,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1288",
       "title": "MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents",
       "date": "2025-08",
       "year": 2025,
@@ -21572,8 +21645,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1288,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1288",
+      "sourceLine": 1291,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1291",
       "title": "MMAU",
       "date": "2024-10",
       "year": 2024,
@@ -21637,8 +21710,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1291,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1291",
+      "sourceLine": 1294,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1294",
       "title": "LongVideoBench",
       "date": "2024-07",
       "year": 2024,
@@ -21702,8 +21775,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1294,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1294",
+      "sourceLine": 1297,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1297",
       "title": "Video-MME",
       "date": "2024-05",
       "year": 2024,
@@ -21767,8 +21840,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1297,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1297",
+      "sourceLine": 1300,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1300",
       "title": "MMInA",
       "date": "2024-04",
       "year": 2024,
@@ -21832,8 +21905,8 @@
       "ancestors": [
         "benchmarks/6-1"
       ],
-      "sourceLine": 1300,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1300",
+      "sourceLine": 1303,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1303",
       "title": "GAIA",
       "date": "2023-11",
       "year": 2023,
@@ -21897,8 +21970,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1308,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1308",
+      "sourceLine": 1311,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1311",
       "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
       "date": "2026-12",
       "year": 2026,
@@ -21971,8 +22044,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1311,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1311",
+      "sourceLine": 1314,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1314",
       "title": "StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation",
       "date": "2026-11",
       "year": 2026,
@@ -22040,8 +22113,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1314,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1314",
+      "sourceLine": 1317,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1317",
       "title": "MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks",
       "date": "2026-11",
       "year": 2026,
@@ -22101,8 +22174,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1317,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1317",
+      "sourceLine": 1320,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1320",
       "title": "VideoVIBE: A Video-Grounded Diagnostic Benchmark for One-Shot Interactive Website Generation",
       "date": "2026-08",
       "year": 2026,
@@ -22162,8 +22235,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1320,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1320",
+      "sourceLine": 1323,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1323",
       "title": "DrawAI",
       "date": "2026-08",
       "year": 2026,
@@ -22227,8 +22300,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1323,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1323",
+      "sourceLine": 1326,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1326",
       "title": "VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?",
       "date": "2026-08",
       "year": 2026,
@@ -22292,8 +22365,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1326,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1326",
+      "sourceLine": 1329,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1329",
       "title": "VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing",
       "date": "2026-08",
       "year": 2026,
@@ -22357,8 +22430,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1329,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1329",
+      "sourceLine": 1332,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1332",
       "title": "AVE-Compass",
       "date": "2026-07",
       "year": 2026,
@@ -22418,8 +22491,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1332,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1332",
+      "sourceLine": 1335,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1335",
       "title": "PPT-Eval: A Benchmark for Computer-Use Agents on PowerPoint Tasks",
       "date": "2026-06",
       "year": 2026,
@@ -22483,8 +22556,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1335,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1335",
+      "sourceLine": 1338,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1338",
       "title": "AgenticVBench: Can AI Agents Complete Real-World Video Production Tasks?",
       "date": "2026-05",
       "year": 2026,
@@ -22553,8 +22626,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1338,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1338",
+      "sourceLine": 1341,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1341",
       "title": "Automatic Slide Updating with User-Defined Dynamic Templates and Natural Language Instructions (DynaSlide)",
       "date": "2026-04",
       "year": 2026,
@@ -22614,8 +22687,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1341,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1341",
+      "sourceLine": 1344,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1344",
       "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
       "date": "2026-03",
       "year": 2026,
@@ -22675,8 +22748,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1344,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1344",
+      "sourceLine": 1347,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1347",
       "title": "PresentBench: A Fine-Grained Rubric-Based Benchmark for Slide Generation",
       "date": "2026-03",
       "year": 2026,
@@ -22736,8 +22809,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1347,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1347",
+      "sourceLine": 1350,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1350",
       "title": "FronTalk: Benchmarking Front-End Development as Conversational Code Generation with Multi-Modal Feedback",
       "date": "2025-12",
       "year": 2025,
@@ -22797,8 +22870,8 @@
       "ancestors": [
         "benchmarks/6-2"
       ],
-      "sourceLine": 1350,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1350",
+      "sourceLine": 1353,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1353",
       "title": "PPTArena: A Benchmark for PowerPoint Editing",
       "date": "2025-12",
       "year": 2025,
@@ -22862,8 +22935,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1356,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1356",
+      "sourceLine": 1359,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1359",
       "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
       "date": "2026-12",
       "year": 2026,
@@ -22923,8 +22996,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1359,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1359",
+      "sourceLine": 1362,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1362",
       "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
       "date": "2026-12",
       "year": 2026,
@@ -22996,8 +23069,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1362,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1362",
+      "sourceLine": 1365,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1365",
       "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
       "date": "2026-12",
       "year": 2026,
@@ -23057,8 +23130,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1365,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1365",
+      "sourceLine": 1368,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1368",
       "title": "Time-Aware Assistive Navigation (TIMELI)",
       "date": "2026-09",
       "year": 2026,
@@ -23122,8 +23195,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1368,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1368",
+      "sourceLine": 1371,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1371",
       "title": "When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs",
       "date": "2026-08",
       "year": 2026,
@@ -23187,8 +23260,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1371,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1371",
+      "sourceLine": 1374,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1374",
       "title": "OmniAssistBench: Assistant-style Interaction Benchmark for Omni-LLMs",
       "date": "2026-08",
       "year": 2026,
@@ -23252,8 +23325,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1374,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1374",
+      "sourceLine": 1377,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1377",
       "title": "JarvisBench: Always-on Intelligence Between Humans and Agents",
       "date": "2026-08",
       "year": 2026,
@@ -23321,8 +23394,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1377,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1377",
+      "sourceLine": 1380,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1380",
       "title": "VAmoS Bench: Voice Agent Simulation Bench",
       "date": "2026-07",
       "year": 2026,
@@ -23386,8 +23459,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1380,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1380",
+      "sourceLine": 1383,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1383",
       "title": "GPTNT",
       "date": "2026-06",
       "year": 2026,
@@ -23451,8 +23524,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1383,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1383",
+      "sourceLine": 1386,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1386",
       "title": "VideoFDB",
       "date": "2026-05",
       "year": 2026,
@@ -23512,8 +23585,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1386,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1386",
+      "sourceLine": 1389,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1389",
       "title": "OmniInteract",
       "date": "2026-05",
       "year": 2026,
@@ -23577,8 +23650,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1389,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1389",
+      "sourceLine": 1392,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1392",
       "title": "τ-Voice",
       "date": "2026-03",
       "year": 2026,
@@ -23642,8 +23715,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1392,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1392",
+      "sourceLine": 1395,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1395",
       "title": "AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding",
       "date": "2025-12",
       "year": 2025,
@@ -23707,8 +23780,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1395,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1395",
+      "sourceLine": 1398,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1398",
       "title": "VoiceAssistant-Eval",
       "date": "2025-09",
       "year": 2025,
@@ -23772,8 +23845,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1398,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1398",
+      "sourceLine": 1401,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1401",
       "title": "MultiVox",
       "date": "2025-07",
       "year": 2025,
@@ -23833,8 +23906,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1401,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1401",
+      "sourceLine": 1404,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1404",
       "title": "ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models",
       "date": "2025-07",
       "year": 2025,
@@ -23898,8 +23971,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1404,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1404",
+      "sourceLine": 1407,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1407",
       "title": "OmniMMI",
       "date": "2025-03",
       "year": 2025,
@@ -23959,8 +24032,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1407,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1407",
+      "sourceLine": 1410,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1410",
       "title": "VoiceBench",
       "date": "2024-10",
       "year": 2024,
@@ -24028,8 +24101,8 @@
       "ancestors": [
         "benchmarks/6-3"
       ],
-      "sourceLine": 1410,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1410",
+      "sourceLine": 1413,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1413",
       "title": "COMMA",
       "date": "2024-10",
       "year": 2024,
@@ -24093,8 +24166,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1416,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1416",
+      "sourceLine": 1419,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1419",
       "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
       "date": "2026-12",
       "year": 2026,
@@ -24154,8 +24227,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1419,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1419",
+      "sourceLine": 1422,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1422",
       "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
       "date": "2026-12",
       "year": 2026,
@@ -24215,8 +24288,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1422,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1422",
+      "sourceLine": 1425,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1425",
       "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
       "date": "2026-11",
       "year": 2026,
@@ -24280,8 +24353,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1425,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1425",
+      "sourceLine": 1428,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1428",
       "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
       "date": "2026-11",
       "year": 2026,
@@ -24345,8 +24418,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1428,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1428",
+      "sourceLine": 1431,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1431",
       "title": "MemU-Bench: Benchmarking GUI Agents on Long-Horizon User Interactions",
       "date": "2026-10",
       "year": 2026,
@@ -24406,8 +24479,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1431,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1431",
+      "sourceLine": 1434,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1434",
       "title": "Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications",
       "date": "2026-09",
       "year": 2026,
@@ -24471,8 +24544,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1434,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1434",
+      "sourceLine": 1437,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1437",
       "title": "JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
       "date": "2026-09",
       "year": 2026,
@@ -24536,8 +24609,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1437,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1437",
+      "sourceLine": 1440,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1440",
       "title": "APPSim-Bench: Bridging Real-world Apps and Reproducible Evaluation for Mobile GUI Agents",
       "date": "2026-09",
       "year": 2026,
@@ -24601,8 +24674,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1440,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1440",
+      "sourceLine": 1443,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1443",
       "title": "AgentHijack: Visual Patch Attacks on Multimodal Computer-Use Agents",
       "date": "2026-09",
       "year": 2026,
@@ -24662,8 +24735,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1443,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1443",
+      "sourceLine": 1446,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1446",
       "title": "CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents",
       "date": "2026-09",
       "year": 2026,
@@ -24723,8 +24796,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1446,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1446",
+      "sourceLine": 1449,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1449",
       "title": "Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents",
       "date": "2026-09",
       "year": 2026,
@@ -24788,8 +24861,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1449,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1449",
+      "sourceLine": 1452,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1452",
       "title": "StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection",
       "date": "2026-08",
       "year": 2026,
@@ -24849,8 +24922,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1452,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1452",
+      "sourceLine": 1455,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1455",
       "title": "GUI-CC: Benchmarking Contextual Consistency of GUI World Models as Agent Environments",
       "date": "2026-08",
       "year": 2026,
@@ -24910,8 +24983,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1455,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1455",
+      "sourceLine": 1458,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1458",
       "title": "CUADebug: Diagnosing and Repairing Computer-Use Agent Failures",
       "date": "2026-07",
       "year": 2026,
@@ -24971,8 +25044,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1458,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1458",
+      "sourceLine": 1461,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1461",
       "title": "UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks",
       "date": "2026-07",
       "year": 2026,
@@ -25036,8 +25109,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1461,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1461",
+      "sourceLine": 1464,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1464",
       "title": "OmegaUse-OfficeVal: Benchmarking LLM Agents on Long-Horizon Office-Suite Tasks with Economic Grounding",
       "date": "2026-07",
       "year": 2026,
@@ -25097,8 +25170,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1464,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1464",
+      "sourceLine": 1467,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1467",
       "title": "MMShopBench: A Real-Log Benchmark for Multimodal, Multi-Turn Shopping Agents",
       "date": "2026-07",
       "year": 2026,
@@ -25158,8 +25231,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1467,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1467",
+      "sourceLine": 1470,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1470",
       "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
       "date": "2026-06",
       "year": 2026,
@@ -25227,8 +25300,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1470,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1470",
+      "sourceLine": 1473,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1473",
       "title": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-Use Agentic Tasks in Real-World Professional Fields",
       "date": "2026-06",
       "year": 2026,
@@ -25288,8 +25361,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1473,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1473",
+      "sourceLine": 1476,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1476",
       "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
       "date": "2026-06",
       "year": 2026,
@@ -25359,8 +25432,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1477,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1477",
+      "sourceLine": 1480,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1480",
       "title": "WindowsWorld: A Process-Centric Benchmark of Autonomous GUI Agents in Professional Cross-Application Environments",
       "date": "2026-04",
       "year": 2026,
@@ -25420,8 +25493,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1480,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1480",
+      "sourceLine": 1483,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1483",
       "title": "MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments",
       "date": "2025-12",
       "year": 2025,
@@ -25485,8 +25558,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1483,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1483",
+      "sourceLine": 1486,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1486",
       "title": "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows",
       "date": "2025-05",
       "year": 2025,
@@ -25550,8 +25623,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1486,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1486",
+      "sourceLine": 1489,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1489",
       "title": "WorldGUI: An Interactive Benchmark for Desktop GUI Automation from Any Starting Point",
       "date": "2025-02",
       "year": 2025,
@@ -25611,8 +25684,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1489,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1489",
+      "sourceLine": 1492,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1492",
       "title": "ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use",
       "date": "2025-01",
       "year": 2025,
@@ -25684,8 +25757,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1492,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1492",
+      "sourceLine": 1495,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1495",
       "title": "CRAB",
       "date": "2024-07",
       "year": 2024,
@@ -25749,8 +25822,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1495,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1495",
+      "sourceLine": 1498,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1498",
       "title": "AndroidWorld",
       "date": "2024-05",
       "year": 2024,
@@ -25814,8 +25887,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1498,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1498",
+      "sourceLine": 1501,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1501",
       "title": "OSWorld",
       "date": "2024-04",
       "year": 2024,
@@ -25889,8 +25962,8 @@
       "ancestors": [
         "benchmarks/6-4"
       ],
-      "sourceLine": 1502,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1502",
+      "sourceLine": 1505,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1505",
       "title": "VisualWebArena",
       "date": "2024-01",
       "year": 2024,
@@ -25954,8 +26027,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1508,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1508",
+      "sourceLine": 1511,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1511",
       "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
       "date": "2026-12",
       "year": 2026,
@@ -26015,8 +26088,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1511,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1511",
+      "sourceLine": 1514,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1514",
       "title": "360CityArena: A Realistic Virtual Urban Navigation Benchmark for Embodied Agents",
       "date": "2026-08",
       "year": 2026,
@@ -26080,8 +26153,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1514,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1514",
+      "sourceLine": 1517,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1517",
       "title": "Lingjing: A Simulation Testbed for Multi-Agent Embodied Tasks in Open-Ended Cities",
       "date": "2026-08",
       "year": 2026,
@@ -26141,8 +26214,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1517,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1517",
+      "sourceLine": 1520,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1520",
       "title": "GameWorld",
       "date": "2026-04",
       "year": 2026,
@@ -26206,8 +26279,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1520,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1520",
+      "sourceLine": 1523,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1523",
       "title": "SpatialScore",
       "date": "2025-05",
       "year": 2025,
@@ -26271,8 +26344,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1523,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1523",
+      "sourceLine": 1526,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1526",
       "title": "lmgame-Bench: How Good are LLMs at Playing Games?",
       "date": "2025-05",
       "year": 2025,
@@ -26336,8 +26409,8 @@
       "ancestors": [
         "benchmarks/6-5"
       ],
-      "sourceLine": 1526,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1526",
+      "sourceLine": 1529,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1529",
       "title": "MageBench",
       "date": "2024-12",
       "year": 2024,
@@ -26401,8 +26474,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1536,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1536",
+      "sourceLine": 1539,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1539",
       "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
       "date": "2026-11",
       "year": 2026,
@@ -26466,8 +26539,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1539,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1539",
+      "sourceLine": 1542,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1542",
       "title": "Embodied First Exam",
       "date": "2026-10",
       "year": 2026,
@@ -26539,8 +26612,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1542,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1542",
+      "sourceLine": 1545,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1545",
       "title": "EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know",
       "date": "2026-10",
       "year": 2026,
@@ -26608,8 +26681,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1545,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1545",
+      "sourceLine": 1548,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1548",
       "title": "StationeryBench",
       "date": "2026-09",
       "year": 2026,
@@ -26673,8 +26746,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1548,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1548",
+      "sourceLine": 1551,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1551",
       "title": "Long-Horizon Embodied Decision-Making via Multimodal Memory Compression (DunphyBench / MeMento)",
       "date": "2026-08",
       "year": 2026,
@@ -26734,8 +26807,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1551,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1551",
+      "sourceLine": 1554,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1554",
       "title": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
       "date": "2026-08",
       "year": 2026,
@@ -26799,8 +26872,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1554,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1554",
+      "sourceLine": 1557,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1557",
       "title": "Compiling and Benchmarking Task-State Horizons for Embodied Agents (RoboGraph)",
       "date": "2026-08",
       "year": 2026,
@@ -26860,8 +26933,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1557,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1557",
+      "sourceLine": 1560,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1560",
       "title": "CMU-Drive and V2V-VLA: Cooperative Multi-Agent Unified Driving with Reasoning Benchmark and Vehicle-to-Vehicle Vision-Language-Action Models",
       "date": "2026-08",
       "year": 2026,
@@ -26921,8 +26994,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1560,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1560",
+      "sourceLine": 1563,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1563",
       "title": "RoboDojo",
       "date": "2026-07",
       "year": 2026,
@@ -26990,8 +27063,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1563,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1563",
+      "sourceLine": 1566,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1566",
       "title": "Drone-Bench",
       "date": "2026-07",
       "year": 2026,
@@ -27055,8 +27128,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1566,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1566",
+      "sourceLine": 1569,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1569",
       "title": "MECoBench",
       "date": "2026-06",
       "year": 2026,
@@ -27120,8 +27193,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1569,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1569",
+      "sourceLine": 1572,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1572",
       "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
       "date": "2026-06",
       "year": 2026,
@@ -27193,8 +27266,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1572,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1572",
+      "sourceLine": 1575,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1575",
       "title": "Tabero",
       "date": "2026-05",
       "year": 2026,
@@ -27258,8 +27331,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1575,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1575",
+      "sourceLine": 1578,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1578",
       "title": "RoboWits",
       "date": "2026-05",
       "year": 2026,
@@ -27331,8 +27404,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1578,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1578",
+      "sourceLine": 1581,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1581",
       "title": "ESI-Bench",
       "date": "2026-05",
       "year": 2026,
@@ -27404,8 +27477,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1581,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1581",
+      "sourceLine": 1584,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1584",
       "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
       "date": "2026-03",
       "year": 2026,
@@ -27473,8 +27546,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1584,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1584",
+      "sourceLine": 1587,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1587",
       "title": "MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation",
       "date": "2026-02",
       "year": 2026,
@@ -27542,8 +27615,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1587,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1587",
+      "sourceLine": 1590,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1590",
       "title": "ResponsibleRobotBench",
       "date": "2025-12",
       "year": 2025,
@@ -27607,8 +27680,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1590,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1590",
+      "sourceLine": 1593,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1593",
       "title": "SimWorld-Robotics",
       "date": "2025-09",
       "year": 2025,
@@ -27676,8 +27749,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1593,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1593",
+      "sourceLine": 1596,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1596",
       "title": "GroundAct",
       "date": "2025-08",
       "year": 2025,
@@ -27745,8 +27818,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1596,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1596",
+      "sourceLine": 1599,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1599",
       "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
       "date": "2025-06",
       "year": 2025,
@@ -27818,8 +27891,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1599,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1599",
+      "sourceLine": 1602,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1602",
       "title": "EmbodiedBench",
       "date": "2025-02",
       "year": 2025,
@@ -27887,8 +27960,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1602,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1602",
+      "sourceLine": 1605,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1605",
       "title": "VLABench",
       "date": "2024-12",
       "year": 2024,
@@ -27960,8 +28033,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1605,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1605",
+      "sourceLine": 1608,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1608",
       "title": "PARTNR",
       "date": "2024-10",
       "year": 2024,
@@ -28029,8 +28102,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1608,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1608",
+      "sourceLine": 1611,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1611",
       "title": "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making",
       "date": "2024-10",
       "year": 2024,
@@ -28102,8 +28175,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1611,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1611",
+      "sourceLine": 1614,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1614",
       "title": "CHAIC",
       "date": "2024-09",
       "year": 2024,
@@ -28167,8 +28240,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1614,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1614",
+      "sourceLine": 1617,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1617",
       "title": "RoboCasa / RoboCasa365",
       "date": "2024-06",
       "year": 2024,
@@ -28236,8 +28309,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1617,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1617",
+      "sourceLine": 1620,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1620",
       "title": "RoboScript: Code Generation for Free-Form Manipulation Tasks Across Real and Simulation",
       "date": "2024-02",
       "year": 2024,
@@ -28297,8 +28370,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1620,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1620",
+      "sourceLine": 1623,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1623",
       "title": "LoTa-Bench",
       "date": "2024-02",
       "year": 2024,
@@ -28366,8 +28439,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1623,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1623",
+      "sourceLine": 1626,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1626",
       "title": "RoboEval / CodeBotler",
       "date": "2023-11",
       "year": 2023,
@@ -28435,8 +28508,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1626,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1626",
+      "sourceLine": 1629,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1629",
       "title": "Habitat 3.0",
       "date": "2023-10",
       "year": 2023,
@@ -28500,8 +28573,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1629,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1629",
+      "sourceLine": 1632,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1632",
       "title": "Open X-Embodiment",
       "date": "2023-10",
       "year": 2023,
@@ -28565,8 +28638,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1632,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1632",
+      "sourceLine": 1635,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1635",
       "title": "LIBERO",
       "date": "2023-06",
       "year": 2023,
@@ -28630,8 +28703,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1635,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1635",
+      "sourceLine": 1638,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1638",
       "title": "BEHAVIOR-1K",
       "date": "2022-09",
       "year": 2022,
@@ -28703,8 +28776,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1638,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1638",
+      "sourceLine": 1641,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1641",
       "title": "CALVIN",
       "date": "2021-12",
       "year": 2021,
@@ -28768,8 +28841,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1641,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1641",
+      "sourceLine": 1644,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1644",
       "title": "TEACh",
       "date": "2021-10",
       "year": 2021,
@@ -28833,8 +28906,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1644,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1644",
+      "sourceLine": 1647,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1647",
       "title": "ALFWorld",
       "date": "2020-10",
       "year": 2020,
@@ -28902,8 +28975,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1647,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1647",
+      "sourceLine": 1650,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1650",
       "title": "ALFRED",
       "date": "2019-12",
       "year": 2019,
@@ -28971,8 +29044,8 @@
       "ancestors": [
         "benchmarks/6-6"
       ],
-      "sourceLine": 1650,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1650",
+      "sourceLine": 1653,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1653",
       "title": "JRDB",
       "date": "2019-10",
       "year": 2019,
@@ -29036,8 +29109,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1664,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1664",
+      "sourceLine": 1667,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1667",
       "title": "FlashRT",
       "date": "",
       "year": null,
@@ -29098,8 +29171,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1665,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1665",
+      "sourceLine": 1668,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1668",
       "title": "JarvisHub",
       "date": "",
       "year": null,
@@ -29160,8 +29233,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1666,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1666",
+      "sourceLine": 1669,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1669",
       "title": "OpenAI Agents SDK",
       "date": "",
       "year": null,
@@ -29214,8 +29287,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1667,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1667",
+      "sourceLine": 1670,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1670",
       "title": "Google ADK",
       "date": "",
       "year": null,
@@ -29276,8 +29349,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1668,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1668",
+      "sourceLine": 1671,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1671",
       "title": "LiveKit Agents",
       "date": "",
       "year": null,
@@ -29330,8 +29403,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1669,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1669",
+      "sourceLine": 1672,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1672",
       "title": "Pipecat",
       "date": "",
       "year": null,
@@ -29384,8 +29457,8 @@
       "ancestors": [
         "engineering/7-1"
       ],
-      "sourceLine": 1670,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1670",
+      "sourceLine": 1673,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1673",
       "title": "TEN Framework",
       "date": "",
       "year": null,
@@ -29440,8 +29513,8 @@
         "engineering/7-1",
         "engineering/7-1/interoperability-protocols"
       ],
-      "sourceLine": 1678,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1678",
+      "sourceLine": 1681,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1681",
       "title": "Model Context Protocol (MCP)",
       "date": "",
       "year": null,
@@ -29496,8 +29569,8 @@
         "engineering/7-1",
         "engineering/7-1/interoperability-protocols"
       ],
-      "sourceLine": 1679,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1679",
+      "sourceLine": 1682,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1682",
       "title": "Agent2Agent (A2A)",
       "date": "",
       "year": null,
@@ -29558,8 +29631,8 @@
       "ancestors": [
         "engineering/7-2"
       ],
-      "sourceLine": 1689,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1689",
+      "sourceLine": 1692,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1692",
       "title": "Browser Use",
       "date": "",
       "year": null,
@@ -29617,8 +29690,8 @@
       "ancestors": [
         "engineering/7-2"
       ],
-      "sourceLine": 1690,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1690",
+      "sourceLine": 1693,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1693",
       "title": "Cua",
       "date": "",
       "year": null,
@@ -29671,8 +29744,8 @@
       "ancestors": [
         "engineering/7-2"
       ],
-      "sourceLine": 1691,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1691",
+      "sourceLine": 1694,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1694",
       "title": "Playwright CLI",
       "date": "",
       "year": null,
@@ -29725,8 +29798,8 @@
       "ancestors": [
         "engineering/7-2"
       ],
-      "sourceLine": 1692,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1692",
+      "sourceLine": 1695,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1695",
       "title": "BrowserGym",
       "date": "",
       "year": null,
@@ -29779,8 +29852,8 @@
       "ancestors": [
         "engineering/7-2"
       ],
-      "sourceLine": 1693,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1693",
+      "sourceLine": 1696,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1696",
       "title": "Open Computer Use (Qwen)",
       "date": "",
       "year": null,
@@ -29835,8 +29908,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1703,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1703",
+      "sourceLine": 1706,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1706",
       "title": "XPolicyLab",
       "date": "",
       "year": null,
@@ -29907,8 +29980,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1704,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1704",
+      "sourceLine": 1707,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1707",
       "title": "LeRobot",
       "date": "",
       "year": null,
@@ -29963,8 +30036,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1705,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1705",
+      "sourceLine": 1708,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1708",
       "title": "ROS 2",
       "date": "",
       "year": null,
@@ -30019,8 +30092,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1706,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1706",
+      "sourceLine": 1709,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1709",
       "title": "AgenticROS",
       "date": "",
       "year": null,
@@ -30075,8 +30148,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1707,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1707",
+      "sourceLine": 1710,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1710",
       "title": "DimOS",
       "date": "",
       "year": null,
@@ -30131,8 +30204,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1708,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1708",
+      "sourceLine": 1711,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1711",
       "title": "EmbodiedAgents",
       "date": "",
       "year": null,
@@ -30187,8 +30260,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1709,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1709",
+      "sourceLine": 1712,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1712",
       "title": "RAI",
       "date": "",
       "year": null,
@@ -30243,8 +30316,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1710,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1710",
+      "sourceLine": 1713,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1713",
       "title": "Strands Robots",
       "date": "",
       "year": null,
@@ -30299,8 +30372,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1711,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1711",
+      "sourceLine": 1714,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1714",
       "title": "ROSA",
       "date": "",
       "year": null,
@@ -30355,8 +30428,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1712,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1712",
+      "sourceLine": 1715,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1715",
       "title": "ROS MCP Server",
       "date": "",
       "year": null,
@@ -30411,8 +30484,8 @@
         "engineering/7-3",
         "engineering/7-3/robot-runtimes-and-interfaces"
       ],
-      "sourceLine": 1713,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1713",
+      "sourceLine": 1716,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1716",
       "title": "Reachy Mini / Nemotron tutorial",
       "date": "",
       "year": null,
@@ -30467,8 +30540,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1719,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1719",
+      "sourceLine": 1722,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1722",
       "title": "Grounded SAM 2",
       "date": "",
       "year": null,
@@ -30523,8 +30596,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1720,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1720",
+      "sourceLine": 1723,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1723",
       "title": "SAM 3",
       "date": "",
       "year": null,
@@ -30579,8 +30652,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1721,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1721",
+      "sourceLine": 1724,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1724",
       "title": "FoundationPose",
       "date": "",
       "year": null,
@@ -30635,8 +30708,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1722,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1722",
+      "sourceLine": 1725,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1725",
       "title": "BundleSDF",
       "date": "",
       "year": null,
@@ -30691,8 +30764,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1723,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1723",
+      "sourceLine": 1726,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1726",
       "title": "Contact-GraspNet",
       "date": "",
       "year": null,
@@ -30747,8 +30820,8 @@
         "engineering/7-3",
         "engineering/7-3/perception-and-grasp-backends"
       ],
-      "sourceLine": 1724,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1724",
+      "sourceLine": 1727,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1727",
       "title": "AnyGrasp",
       "date": "",
       "year": null,
@@ -30803,8 +30876,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1730,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1730",
+      "sourceLine": 1733,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1733",
       "title": "MoveIt 2",
       "date": "",
       "year": null,
@@ -30859,8 +30932,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1731,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1731",
+      "sourceLine": 1734,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1734",
       "title": "Nav2",
       "date": "",
       "year": null,
@@ -30915,8 +30988,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1732,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1732",
+      "sourceLine": 1735,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1735",
       "title": "cuRobo",
       "date": "",
       "year": null,
@@ -30971,8 +31044,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1733,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1733",
+      "sourceLine": 1736,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1736",
       "title": "PyRoki",
       "date": "",
       "year": null,
@@ -31027,8 +31100,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1734,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1734",
+      "sourceLine": 1737,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1737",
       "title": "MPlib",
       "date": "",
       "year": null,
@@ -31083,8 +31156,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1735,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1735",
+      "sourceLine": 1738,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1738",
       "title": "Mink",
       "date": "",
       "year": null,
@@ -31139,8 +31212,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1736,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1736",
+      "sourceLine": 1739,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1739",
       "title": "Pink",
       "date": "",
       "year": null,
@@ -31195,8 +31268,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1737,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1737",
+      "sourceLine": 1740,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1740",
       "title": "ros2_control",
       "date": "",
       "year": null,
@@ -31251,8 +31324,8 @@
         "engineering/7-3",
         "engineering/7-3/planning-and-execution-backends"
       ],
-      "sourceLine": 1738,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1738",
+      "sourceLine": 1741,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1741",
       "title": "BehaviorTree.CPP",
       "date": "",
       "year": null,
@@ -31307,8 +31380,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1744,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1744",
+      "sourceLine": 1747,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1747",
       "title": "AI2-THOR",
       "date": "",
       "year": null,
@@ -31363,8 +31436,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1745,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1745",
+      "sourceLine": 1748,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1748",
       "title": "ManiSkill",
       "date": "",
       "year": null,
@@ -31419,8 +31492,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1746,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1746",
+      "sourceLine": 1749,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1749",
       "title": "robosuite",
       "date": "",
       "year": null,
@@ -31475,8 +31548,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1747,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1747",
+      "sourceLine": 1750,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1750",
       "title": "MetaDrive",
       "date": "",
       "year": null,
@@ -31531,8 +31604,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1748,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1748",
+      "sourceLine": 1751,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1751",
       "title": "Isaac Lab",
       "date": "",
       "year": null,
@@ -31587,8 +31660,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1749,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1749",
+      "sourceLine": 1752,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1752",
       "title": "OmniSim",
       "date": "",
       "year": null,
@@ -31643,8 +31716,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1750,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1750",
+      "sourceLine": 1753,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1753",
       "title": "mjbatch",
       "date": "",
       "year": null,
@@ -31699,8 +31772,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1751,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1751",
+      "sourceLine": 1754,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1754",
       "title": "EmbodiedGen V2",
       "date": "",
       "year": null,
@@ -31763,8 +31836,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1752,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1752",
+      "sourceLine": 1755,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1755",
       "title": "SimFoundry",
       "date": "",
       "year": null,
@@ -31827,8 +31900,8 @@
         "engineering/7-3",
         "engineering/7-3/simulation-and-data-pipelines"
       ],
-      "sourceLine": 1753,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1753",
+      "sourceLine": 1756,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1756",
       "title": "Video to Data (V2D)",
       "date": "",
       "year": null,
@@ -31881,8 +31954,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1761,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1761",
+      "sourceLine": 1764,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1764",
       "title": "AgentLab",
       "date": "",
       "year": null,
@@ -31935,8 +32008,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1762,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1762",
+      "sourceLine": 1765,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1765",
       "title": "lmms-eval",
       "date": "",
       "year": null,
@@ -31989,8 +32062,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1763,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1763",
+      "sourceLine": 1766,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1766",
       "title": "Inspect AI",
       "date": "",
       "year": null,
@@ -32051,8 +32124,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1764,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1764",
+      "sourceLine": 1767,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1767",
       "title": "Inspect Robots",
       "date": "",
       "year": null,
@@ -32113,8 +32186,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1765,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1765",
+      "sourceLine": 1768,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1768",
       "title": "VLA Evaluation Harness (Ai2)",
       "date": "",
       "year": null,
@@ -32167,8 +32240,8 @@
       "ancestors": [
         "engineering/7-4"
       ],
-      "sourceLine": 1766,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1766",
+      "sourceLine": 1769,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1769",
       "title": "GPT 6 Astra as an Embodied Policy",
       "date": "",
       "year": null,
@@ -32229,8 +32302,8 @@
       "ancestors": [
         "skills/8-1"
       ],
-      "sourceLine": 1780,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1780",
+      "sourceLine": 1783,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1783",
       "title": "Agent Skills",
       "date": "",
       "year": null,
@@ -32291,8 +32364,8 @@
       "ancestors": [
         "skills/8-1"
       ],
-      "sourceLine": 1781,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1781",
+      "sourceLine": 1784,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1784",
       "title": "skills CLI and skills.sh",
       "date": "",
       "year": null,
@@ -32353,8 +32426,8 @@
       "ancestors": [
         "skills/8-1"
       ],
-      "sourceLine": 1782,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1782",
+      "sourceLine": 1785,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1785",
       "title": "Skills Over MCP",
       "date": "",
       "year": null,
@@ -32407,8 +32480,8 @@
       "ancestors": [
         "skills/8-1"
       ],
-      "sourceLine": 1783,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1783",
+      "sourceLine": 1786,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1786",
       "title": "OpenAI Plugins",
       "date": "",
       "year": null,
@@ -32461,8 +32534,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1793,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1793",
+      "sourceLine": 1796,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1796",
       "title": "Anthropic Skills",
       "date": "",
       "year": null,
@@ -32530,8 +32603,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1794,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1794",
+      "sourceLine": 1797,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1797",
       "title": "Gemini API Skills",
       "date": "",
       "year": null,
@@ -32599,8 +32672,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1795,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1795",
+      "sourceLine": 1798,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1798",
       "title": "NVIDIA Agent Skills",
       "date": "",
       "year": null,
@@ -32668,8 +32741,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1796,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1796",
+      "sourceLine": 1799,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1799",
       "title": "ros-skill",
       "date": "",
       "year": null,
@@ -32745,8 +32818,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1797,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1797",
+      "sourceLine": 1800,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1800",
       "title": "Real2Gym",
       "date": "",
       "year": null,
@@ -32822,8 +32895,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1798,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1798",
+      "sourceLine": 1801,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1801",
       "title": "Browser Use Skill",
       "date": "",
       "year": null,
@@ -32899,8 +32972,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1799,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1799",
+      "sourceLine": 1802,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1802",
       "title": "Cua GUI Automation Skill",
       "date": "",
       "year": null,
@@ -32976,8 +33049,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1800,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1800",
+      "sourceLine": 1803,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1803",
       "title": "Playwright CLI Skill",
       "date": "",
       "year": null,
@@ -33053,8 +33126,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1801,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1801",
+      "sourceLine": 1804,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1804",
       "title": "Hugging Face Skills",
       "date": "",
       "year": null,
@@ -33122,8 +33195,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1802,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1802",
+      "sourceLine": 1805,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1805",
       "title": "LiveKit Agent Skills",
       "date": "",
       "year": null,
@@ -33191,8 +33264,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1803,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1803",
+      "sourceLine": 1806,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1806",
       "title": "Remotion Agent Skills",
       "date": "",
       "year": null,
@@ -33260,8 +33333,8 @@
       "ancestors": [
         "skills/8-2"
       ],
-      "sourceLine": 1804,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1804",
+      "sourceLine": 1807,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1807",
       "title": "Pexo Skills",
       "date": "",
       "year": null,
@@ -33325,8 +33398,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1814,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1814",
+      "sourceLine": 1817,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1817",
       "title": "Awesome Agentic Visual Generation Model",
       "date": "",
       "year": null,
@@ -33370,8 +33443,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1815,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1815",
+      "sourceLine": 1818,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1818",
       "title": "Awesome Proactive Agent",
       "date": "",
       "year": null,
@@ -33415,8 +33488,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1816,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1816",
+      "sourceLine": 1819,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1819",
       "title": "Awesome Agentic Gen",
       "date": "",
       "year": null,
@@ -33460,8 +33533,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1817,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1817",
+      "sourceLine": 1820,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1820",
       "title": "Awesome Agentic MLLMs",
       "date": "",
       "year": null,
@@ -33505,8 +33578,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1818,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1818",
+      "sourceLine": 1821,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1821",
       "title": "GUI Agents Paper List",
       "date": "",
       "year": null,
@@ -33550,8 +33623,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1819,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1819",
+      "sourceLine": 1822,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1822",
       "title": "Awesome GUI Agents",
       "date": "",
       "year": null,
@@ -33595,8 +33668,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1820,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1820",
+      "sourceLine": 1823,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1823",
       "title": "Awesome UI Agents",
       "date": "",
       "year": null,
@@ -33640,8 +33713,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1821,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1821",
+      "sourceLine": 1824,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1824",
       "title": "Awesome GUI Agent",
       "date": "",
       "year": null,
@@ -33685,8 +33758,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1822,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1822",
+      "sourceLine": 1825,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1825",
       "title": "Awesome Robot Use Agent",
       "date": "",
       "year": null,
@@ -33738,8 +33811,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1823,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1823",
+      "sourceLine": 1826,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1826",
       "title": "Awesome Multimodal Embodied Agents",
       "date": "",
       "year": null,
@@ -33783,8 +33856,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1824,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1824",
+      "sourceLine": 1827,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1827",
       "title": "Awesome Embodied Data Pyramid",
       "date": "",
       "year": null,
@@ -33828,8 +33901,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1825,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1825",
+      "sourceLine": 1828,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1828",
       "title": "datasets.bot",
       "date": "",
       "year": null,
@@ -33873,8 +33946,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1826,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1826",
+      "sourceLine": 1829,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1829",
       "title": "Awesome Multimodal Modeling",
       "date": "",
       "year": null,
@@ -33918,8 +33991,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1827,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1827",
+      "sourceLine": 1830,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1830",
       "title": "Awesome World Models",
       "date": "",
       "year": null,
@@ -33963,8 +34036,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1828,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1828",
+      "sourceLine": 1831,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1831",
       "title": "Awesome Large Multimodal Agents",
       "date": "",
       "year": null,
@@ -34008,8 +34081,8 @@
       "section": "related",
       "path": [],
       "ancestors": [],
-      "sourceLine": 1829,
-      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1829",
+      "sourceLine": 1832,
+      "sourceUrl": "https://github.com/OpenEnvision/Awesome-Multimodal-Agent/blob/main/README.md?plain=1#L1832",
       "title": "Awesome LLMs for Video Understanding",
       "date": "",
       "year": null,
@@ -34048,6 +34121,6 @@
       "anchor": null
     }
   ],
-  "sourceHash": "d8e41015b2951057c0895d6a6e1e975397dde39315eb6da0c2f2cd7ee4f80b71",
+  "sourceHash": "8fbb19a727a2b8c96428216db364bb8508821fc60a599162b3ecec45abaf6f4d",
   "updated": "2026-12-11"
 }
