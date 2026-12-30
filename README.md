@@ -746,6 +746,9 @@ These works enable multimodal agents but are not presented as end-to-end systems
 
 This branch includes GUI action models, robot VLAs, and policies that span digital and physical tasks. The interface and evaluated setting are recorded per entry; action outputs do not count as an additional input modality.
 
+- **TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters** [![arXiv 2612.44286](https://img.shields.io/badge/arXiv-2612.44286-b31b1b.svg)](https://arxiv.org/abs/2612.44286) [Code](https://huggingface.co/sungguk/TickCUA-0.2M) [Data](https://huggingface.co/datasets/sungguk/TickCUA-Boards) [Demo](https://sunggukcha.github.io/tickcua/)
+  *2026-12 · Preprint* — **Artifact:** GUI action policy — **Role:** Retains a visual key for a briefly highlighted job and selects its report after the rows move — **Modalities / channels:** RGB screen stream and one of four command IDs
+  **Canonical placement:** The paper evaluates a learned wait-or-click policy on fixed-column lists. Reversing the alerts changes the required click on an identical final screen.
 - **NVIDIA Isaac GR00T 2** <a id="groot-2"></a> [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://research.nvidia.com/labs/gear/gr00t-2/)  
   *2026-11 · Technical report* — **Artifact:** Generalist world-action model — **Role:** Predicts future video and robot actions together and adapts from human or handheld demonstrations across several embodiments — **Modalities / channels:** Language; Images and video; Robot state and actions  
   **Canonical placement:** The technical release evaluates the policy and a visual steering interface driven by a reasoning model. It follows the earlier GR00T N1 series
